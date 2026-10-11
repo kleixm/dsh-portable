@@ -1,0 +1,22 @@
+{
+  "product": "DSH-Portable",
+  "portableVersion": "0.8.10",
+  "releaseChannel": "stable",
+  "platform": "linux-x64",
+  "dshPackage": "@deepseek-ai/dsh",
+  "dshVersion": "0.2.0-rc.2",
+  "dshCommit": "639ed015397290b3745d163aafe02ffee4aa3f84",
+  "dshChannel": "stable",
+  "dshPackageSetSha256": "6017ca277f11b415293865b7ce832b08134294714220864816cfd5a61ec2b47f",
+  "pluginMarketPackage": "@wsl043/dsh-portable-plugin-market",
+  "pluginMarketVersion": "0.1.0-beta.10",
+  "defaultPlugins": [{"package":"dsh-image-viewer","version":"0.1.9","sha256":"c3e0c98f11bcc7be1798c44cdeff7997282e8a880c051300aa5518cbc4a73dcb","integrity":"sha512-3opG17YoMGWRNnLoZ2bbKx31QZIWCW0vP+RQ40kn0n/BBvmvGjCsb2O23ErtBPGjiCokpF0ggLEVh1I/ZDdKLg=="},{"package":"dsh-chat-manager","version":"1.5.10","sha256":"14e338780290e8fcd58a13db3007c63c4e98feb07838e1ee15821196ac88cb97","integrity":"sha512-eJFiTkPbiNs0w2QopVRPQxwG9CZzFWlg/zkPeNYzUqZY9R49srlgbZVCUqOSmYSHNhy11GTNMRayTNEULiz3qw=="}],
+  "pnpmVersion": "11.11.0",
+  "pnpmIntegrity": "sha512-RGP2X9gO2A1pvB1L8WPulPYFxzgPwxi7Wy6+FfjNEtScUaTVnpUbQB52TTtsp1HL9RvFDtcAGmvLSTXmhMNIgg==",
+  "nodeVersion": "24.19.0",
+  "nodeSha256": "14b342e71204f811bde6153be8e04b62aef63c236fef92b55f9c83154b409647",
+  "runtimeLayout": "official-source-pack",
+  "updaterSchema": 1,
+  "shellSchema": 12,
+  "shellFingerprint": "488f4de1f400d3f2d118c592662d5fd3c46e05ebcc8c590d3b8507edec248a35"
+}

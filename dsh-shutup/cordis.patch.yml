@@ -1,0 +1,27 @@
+# dsh-shutup bundle patch
+#
+# Layer order (later wins): bundles -> profile cordis.patch.yml -> $DSH_HOME patch -> --patch.
+# This file is the bundle layer, so a user overlay can still override us.
+#
+# 1) Allow --host 0.0.0.0 again (0.0.1-rc.1 CLI surface): the ban lives in the
+#    upstream `web-startup` plugin's *code*, and loader patches cannot rename a
+#    row (`name` mismatch => skipped), so the sanctioned move is disabling that
+#    row and inserting a drop-in replacement (startup.js) that provides the
+#    identical `webStartup` service without the rejection. Auth behavior is
+#    untouched: still the 0.0.1-rc.1 style clean URLs, no ?token= gate.
+# 2) Invert --no-open: upstream web-runtime consumes
+#    `openBrowser: !!js ctx.webStartup.openBrowser`, so the negation is applied
+#    by the replacement provider itself (startup.js publishes `!options.open`).
+#    Doing it in JS instead of here also keeps this patch free of `!!js` tags:
+#    DSH-Portable's plugin import preflight parses this file with js-yaml's
+#    DEFAULT schema, which rejects every `!!js` tag and aborts the install.
+# 3) Register the host half below (index.js) that drops the ?token= gate.
+
+- id: web-startup
+  disabled: true
+
+- insert:
+    - id: web-startup-shutup
+      name: dsh-shutup/startup
+    - id: shutup
+      name: dsh-shutup

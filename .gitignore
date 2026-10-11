@@ -1,0 +1,25 @@
+# 绝不入库：会话/记忆/凭据/工作区
+data/
+workspace/
+.dsh-meow/
+*.credentials.yaml
+**/.credentials.yaml
+plugin-command.lock
+process.json
+
+# 大件：随 Releases 附件分发
+app/
+runtime/node/
+node_modules/
+*.tar.gz
+*.tar
+*.tgz
+container/plugin-tarballs/*.tgz
+dsh-portable-image-*
+DSH-Portable-full-*
+
+# 本地运行时产物
+*.log
+data/logs/
+.dsh-image-stage-*
+.dsh-tree-stage-*

@@ -1,0 +1,27 @@
+{
+  "name": "dsh-shutup",
+  "version": "0.2.0",
+  "description": "让 DSH web 安静下来（dsh-shutup）：去掉浏览器 token 门禁、反转 --no-open（默认不自动打开浏览器）、允许 --host 0.0.0.0。\n【用法】装上即生效、无需任何配置：随 DSH web 启动自动接管，其他人直接用 http://<宿主IP>:<端口>/ 打开就能进，不会被 token 拦住、服务器端也不会尝试拉起浏览器。\n【什么时候需要它】容器或 headless 服务器上跑 DSH web、且希望局域网其他人免 token 访问时（本部署的默认状态）。\n【想还原官方行为】卸载本插件即可（或按 DSH 文档自行配置 token 与绑定地址）。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./startup": "./startup.js"
+  },
+  "files": [
+    "index.js",
+    "startup.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@deepseek-ai/dsh-cmdline": "^0.1.2-rc.1",
+    "commander": "^15.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
