@@ -1,5 +1,6 @@
 # DSH-Portable 内网离线交付（私有）
 
+> 仓库：<https://github.com/kleixm/dsh-portable>（私有）｜ 交付件：**Releases 页**里的镜像与目录整包
 > 内网离线服务器上几个人共用的 **DeepSeek Harness（DSH）便携版**：整体拷一个文件夹／一个镜像，跑一条命令就能用。
 > 本仓库是这套交付的**文档与构建配方**；镜像与目录整包作为 **Releases 附件**提供。
 
